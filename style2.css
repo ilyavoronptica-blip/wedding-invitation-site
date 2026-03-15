@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marck+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marck+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px ;
+}
+
+body {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.text {    order: 1;/*порядок блоков */ }
+.prozrach {    order: 2;/*порядок блоков */ }
+.dress {    order: 3;/*порядок блоков */ }
+.end {
+    order: 4;
+}
+
+.zad{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 110vw;
+    height: 100vh;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -o-object-position: center;
+    object-position: center;
+    z-index: -1;
+}
+
+.zad::-webkit-scrollbar{
+    width: 0;
+}
+
+.text{
+    width: 100%;
+    min-height: 100vh;
+    flex-direction: column;
+    z-index: 1;
+    padding-top: 7rem;
+    display: flex
+}
+
+.prig{
+    font-family: "Sansation";
+    font-size: 2.5rem;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 2.5em;
+}
+
+.imena{
+    font-family: "Great Vibes";
+    font-size: 4.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.octy{
+    font-family: "Sansation";
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 200;
+    margin-top: 10rem;
+}
+
+.day{
+    font-family: "Sansation";
+    font-size: 4.5rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -2rem;
+
+}
+
+.year{
+    font-family: "Sansation";
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -2.5rem;
+}
+
+.prozrach{
+    background-color: rgba(255, 255, 255, 0.5);
+    flex-direction: column;
+    width: 100%;
+    min-height: 60vh;
+    position: relative;
+    z-index: 1;
+    display: flex
+}
+
+.dear{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    padding-top: 3rem;
+
+}
+
+.scoro{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.timing{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 4.5rem;
+}
+
+.timing1-1{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.2rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+    font-weight: 500;
+}
+
+.timing1{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.2rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 700;
+}
+
+.zona{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.8rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.zona1{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.8rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: -1.5rem;
+}
+
+.zona2{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.8rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.dress{
+    background-color: white;
+    flex-direction: column;
+    width: 100%;
+    min-height: 50vh;
+    position: relative;
+    z-index: 1;
+    display: flex
+}
+
+.code{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+.pivet{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.present{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+.present1{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.waiting{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 500;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    font-weight: 700;
+}
+
+.waiting1{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.end{
+    background-color: #c8bdb35e;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 1;
+    border: 0.2px #c8bdb3ec solid;
+    position: relative;
+    margin-top: auto;
+}
